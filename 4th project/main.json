@@ -1,0 +1,23 @@
+[
+  { "title": "The Lost World", "genre": "Adventure", "rating": 5, "available": true,  "img": "https://picsum.photos/200/300?1" },
+  { "title": "Magic Forest", "genre": "Fantasy", "rating": 4, "available": true,  "img": "https://picsum.photos/200/300?2" },
+  { "title": "Haunted Night", "genre": "Horror", "rating": 3, "available": false, "img": "https://picsum.photos/200/300?3" },
+  { "title": "Ocean Tales", "genre": "Adventure", "rating": 4, "available": true,  "img": "https://picsum.photos/200/300?4" },
+  { "title": "Dream Wings", "genre": "Fantasy", "rating": 5, "available": true,  "img": "https://picsum.photos/200/300?5" },
+  { "title": "Hero Rise", "genre": "Action", "rating": 5, "available": true,  "img": "https://picsum.photos/200/300?6" },
+  { "title": "The Clever Fox", "genre": "Moral Story", "rating": 4, "available": true, "img": "https://picsum.photos/200/300?10" },
+  { "title": "The Lion and the Mouse", "genre": "Moral Story", "rating": 5, "available": true, "img": "https://picsum.photos/200/300?11" },
+  { "title": "The Honest Woodcutter", "genre": "Moral Story", "rating": 5, "available": true, "img": "https://picsum.photos/200/300?13" },
+  { "title": "The Honest Woodcutter", "genre": "Moral Story", "rating": 5, "available": true, "img": "https://picsum.photos/200/300?13" },
+
+  { "title": "பொன்னியின் செல்வன்", "genre": "வரலாறு", "rating": 5, "available": true,  "img": "https://picsum.photos/200/300?7" },
+  { "title": "சிவகாமியின் சபதம்", "genre": "வரலாறு", "rating": 4, "available": true,  "img": "https://picsum.photos/200/300?8" },
+  { "title": "சிலப்பதிகாரம்", "genre": "காப்பியம்", "rating": 5, "available": true,  "img": "https://picsum.photos/200/300?9" },
+  { "title": "பார்த்திபன் கனவு", "genre": "வரலாறு", "rating": 4, "available": true, "img": "https://picsum.photos/200/300?14" },
+  { "title": "அலையோசை", "genre": "சமூகம்", "rating": 5, "available": true, "img": "https://picsum.photos/200/300?15" },
+  { "title": "முள்ளும் மலரும்", "genre": "காதல்", "rating": 3, "available": true, "img": "https://picsum.photos/200/300?16" },
+  { "title": "தலைமுறைகள்", "genre": "சமூகம்", "rating": 4, "available": true, "img": "https://picsum.photos/200/300?17" },
+  { "title": "வேதாளம் சொன்ன கதைகள்", "genre": "நாட்டுப்புறம்", "rating": 4, "available": true, "img": "https://picsum.photos/200/300?18" },
+  { "title": "நாலடியார்", "genre": "நீதி இலக்கியம்", "rating": 4, "available": true, "img": "https://picsum.photos/200/300?22" }
+]
+
